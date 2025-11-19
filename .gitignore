@@ -1,0 +1,5 @@
+# Ignore system folders and files
+AppData/
+NTUSER.*
+Cookies/
+Downloads/
